@@ -1,25 +1,25 @@
 [
  {
-  "date": "2026-11-30",
-  "name": "2026-11-30-launch",
+  "date": "2026-12-01",
+  "name": "2026-12-01-31-courts",
   "format": "launch",
-  "hook": "A basketball game you finish in 60 seconds",
-  "court": "Neon Drive",
-  "seconds": 22.6,
-  "clip": "clips/2026-11-30-launch.mp4",
-  "thumb": "thumbs/2026-11-30-launch.jpg",
-  "mb": 6.7
+  "hook": "31 courts and counting. Which one is yours?",
+  "court": "Arcade",
+  "seconds": 30.5,
+  "clip": "clips/2026-12-01-31-courts.mp4",
+  "thumb": "thumbs/2026-12-01-31-courts.jpg",
+  "mb": 7.5
  },
  {
-  "date": "2026-12-02",
-  "name": "2026-12-02-trick-dunks",
+  "date": "2026-12-03",
+  "name": "2026-12-03-court-mix",
   "format": "launch",
-  "hook": "Hardest trick dunk in a basketball game?",
-  "court": "Rooftop",
-  "seconds": 17.6,
-  "clip": "clips/2026-12-02-trick-dunks.mp4",
-  "thumb": "thumbs/2026-12-02-trick-dunks.jpg",
-  "mb": 8.0
+  "hook": "Every court has its own song. This is the Court Mix.",
+  "court": "Sunset",
+  "seconds": 15.6,
+  "clip": "clips/2026-12-03-court-mix.mp4",
+  "thumb": "thumbs/2026-12-03-court-mix.jpg",
+  "mb": 2.8
  },
  {
   "date": "2026-12-04",
@@ -44,25 +44,25 @@
   "mb": 3.6
  },
  {
-  "date": "2026-12-01",
-  "name": "2026-12-01-31-courts",
+  "date": "2026-11-30",
+  "name": "2026-11-30-launch",
   "format": "launch",
-  "hook": "31 courts in 30 seconds. Which one is yours?",
-  "court": "Arcade",
-  "seconds": 30.5,
-  "clip": "clips/2026-12-01-31-courts.mp4",
-  "thumb": "thumbs/2026-12-01-31-courts.jpg",
-  "mb": 7.5
+  "hook": "A basketball game you finish in 60 seconds",
+  "court": "Neon Drive",
+  "seconds": 22.6,
+  "clip": "clips/2026-11-30-launch.mp4",
+  "thumb": "thumbs/2026-11-30-launch.jpg",
+  "mb": 6.7
  },
  {
-  "date": "2026-12-03",
-  "name": "2026-12-03-court-mix",
+  "date": "2026-12-02",
+  "name": "2026-12-02-trick-dunks",
   "format": "launch",
-  "hook": "Every court has its own song. This is the Court Mix.",
-  "court": "Sunset",
-  "seconds": 15.6,
-  "clip": "clips/2026-12-03-court-mix.mp4",
-  "thumb": "thumbs/2026-12-03-court-mix.jpg",
-  "mb": 2.8
+  "hook": "Hardest trick dunk in a basketball game?",
+  "court": "Rooftop",
+  "seconds": 17.6,
+  "clip": "clips/2026-12-02-trick-dunks.mp4",
+  "thumb": "thumbs/2026-12-02-trick-dunks.jpg",
+  "mb": 8.1
  }
 ]
