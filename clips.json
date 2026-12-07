@@ -64,5 +64,16 @@
   "clip": "clips/2026-12-02-trick-dunks.mp4",
   "thumb": "thumbs/2026-12-02-trick-dunks.jpg",
   "mb": 8.1
+ },
+ {
+  "date": "2026-12-07",
+  "name": "2026-12-07-moving-hoop-paper",
+  "format": "elevator",
+  "hook": "The hoop never stops moving. Can you score?",
+  "court": "Sketchbook",
+  "seconds": 13.6,
+  "clip": "clips/2026-12-07-moving-hoop-paper.mp4",
+  "thumb": "thumbs/2026-12-07-moving-hoop-paper.jpg",
+  "mb": 2.8
  }
 ]
