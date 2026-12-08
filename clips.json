@@ -75,5 +75,16 @@
   "clip": "clips/2026-12-07-moving-hoop-paper.mp4",
   "thumb": "thumbs/2026-12-07-moving-hoop-paper.jpg",
   "mb": 2.8
+ },
+ {
+  "date": "2026-12-08",
+  "name": "2026-12-08-basketball-iq-space",
+  "format": "iq",
+  "hook": "Basketball IQ test: read the wind",
+  "court": "Moon Base",
+  "seconds": 11.6,
+  "clip": "clips/2026-12-08-basketball-iq-space.mp4",
+  "thumb": "thumbs/2026-12-08-basketball-iq-space.jpg",
+  "mb": 1.5
  }
 ]
