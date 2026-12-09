@@ -86,5 +86,16 @@
   "clip": "clips/2026-12-08-basketball-iq-space.mp4",
   "thumb": "thumbs/2026-12-08-basketball-iq-space.jpg",
   "mb": 1.5
+ },
+ {
+  "date": "2026-12-09",
+  "name": "2026-12-09-trick-dunks-desert",
+  "format": "dunk",
+  "hook": "Hardest trick dunk in a basketball game?",
+  "court": "Pyramids",
+  "seconds": 15.6,
+  "clip": "clips/2026-12-09-trick-dunks-desert.mp4",
+  "thumb": "thumbs/2026-12-09-trick-dunks-desert.jpg",
+  "mb": 6.9
  }
 ]
