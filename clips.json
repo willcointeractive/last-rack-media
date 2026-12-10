@@ -97,5 +97,16 @@
   "clip": "clips/2026-12-09-trick-dunks-desert.mp4",
   "thumb": "thumbs/2026-12-09-trick-dunks-desert.jpg",
   "mb": 6.9
+ },
+ {
+  "date": "2026-12-10",
+  "name": "2026-12-10-deep-three-city",
+  "format": "deep",
+  "hook": "How deep can you go in this basketball game?",
+  "court": "Sleeping City",
+  "seconds": 13.6,
+  "clip": "clips/2026-12-10-deep-three-city.mp4",
+  "thumb": "thumbs/2026-12-10-deep-three-city.jpg",
+  "mb": 2.9
  }
 ]
