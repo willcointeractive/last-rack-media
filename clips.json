@@ -119,5 +119,16 @@
   "clip": "clips/2026-12-11-buzzer-beater-ruled.mp4",
   "thumb": "thumbs/2026-12-11-buzzer-beater-ruled.jpg",
   "mb": 2.6
+ },
+ {
+  "date": "2026-12-12",
+  "name": "2026-12-12-crosswind-sunset",
+  "format": "wind",
+  "hook": "Can you bend a shot through the wind?",
+  "court": "Sunset",
+  "seconds": 13.6,
+  "clip": "clips/2026-12-12-crosswind-sunset.mp4",
+  "thumb": "thumbs/2026-12-12-crosswind-sunset.jpg",
+  "mb": 3.8
  }
 ]
