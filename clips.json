@@ -130,5 +130,16 @@
   "clip": "clips/2026-12-12-crosswind-sunset.mp4",
   "thumb": "thumbs/2026-12-12-crosswind-sunset.jpg",
   "mb": 3.8
+ },
+ {
+  "date": "2026-12-13",
+  "name": "2026-12-13-score-challenge-highland",
+  "format": "classic",
+  "hook": "Beat this score in 60 seconds",
+  "court": "High Country",
+  "seconds": 14.6,
+  "clip": "clips/2026-12-13-score-challenge-highland.mp4",
+  "thumb": "thumbs/2026-12-13-score-challenge-highland.jpg",
+  "mb": 6.0
  }
 ]
