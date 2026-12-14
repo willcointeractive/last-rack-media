@@ -141,5 +141,16 @@
   "clip": "clips/2026-12-13-score-challenge-highland.mp4",
   "thumb": "thumbs/2026-12-13-score-challenge-highland.jpg",
   "mb": 6.0
+ },
+ {
+  "date": "2026-12-14",
+  "name": "2026-12-14-moving-hoop-cave",
+  "format": "elevator",
+  "hook": "The hoop never stops moving. Can you score?",
+  "court": "Crystal Cave",
+  "seconds": 13.6,
+  "clip": "clips/2026-12-14-moving-hoop-cave.mp4",
+  "thumb": "thumbs/2026-12-14-moving-hoop-cave.jpg",
+  "mb": 2.7
  }
 ]
