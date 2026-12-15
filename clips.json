@@ -152,5 +152,27 @@
   "clip": "clips/2026-12-14-moving-hoop-cave.mp4",
   "thumb": "thumbs/2026-12-14-moving-hoop-cave.jpg",
   "mb": 2.7
+ },
+ {
+  "date": "2026-12-15",
+  "name": "2026-12-15-basketball-iq-school",
+  "format": "iq",
+  "hook": "Basketball IQ test: read the wind",
+  "court": "Snow Day",
+  "seconds": 11.6,
+  "clip": "clips/2026-12-15-basketball-iq-school.mp4",
+  "thumb": "thumbs/2026-12-15-basketball-iq-school.jpg",
+  "mb": 4.8
+ },
+ {
+  "date": "2026-12-15",
+  "name": "2026-12-15-31-courts-remix",
+  "format": "tour",
+  "hook": "31 courts and counting. Which one is yours?",
+  "court": "All 31 so far",
+  "seconds": 30.5,
+  "clip": "clips/2026-12-15-31-courts-remix.mp4",
+  "thumb": "thumbs/2026-12-15-31-courts-remix.jpg",
+  "mb": 8.4
  }
 ]
