@@ -174,5 +174,16 @@
   "clip": "clips/2026-12-15-31-courts-remix.mp4",
   "thumb": "thumbs/2026-12-15-31-courts-remix.jpg",
   "mb": 8.4
+ },
+ {
+  "date": "2026-12-16",
+  "name": "2026-12-16-trick-dunks-gym",
+  "format": "dunk",
+  "hook": "Hardest trick dunk in a basketball game?",
+  "court": "Old Gym",
+  "seconds": 15.6,
+  "clip": "clips/2026-12-16-trick-dunks-gym.mp4",
+  "thumb": "thumbs/2026-12-16-trick-dunks-gym.jpg",
+  "mb": 8.7
  }
 ]
