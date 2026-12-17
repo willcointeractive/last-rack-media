@@ -185,5 +185,16 @@
   "clip": "clips/2026-12-16-trick-dunks-gym.mp4",
   "thumb": "thumbs/2026-12-16-trick-dunks-gym.jpg",
   "mb": 8.7
+ },
+ {
+  "date": "2026-12-17",
+  "name": "2026-12-17-deep-three-prairie",
+  "format": "deep",
+  "hook": "How deep can you go in this basketball game?",
+  "court": "Pasture",
+  "seconds": 13.6,
+  "clip": "clips/2026-12-17-deep-three-prairie.mp4",
+  "thumb": "thumbs/2026-12-17-deep-three-prairie.jpg",
+  "mb": 5.3
  }
 ]
