@@ -196,5 +196,16 @@
   "clip": "clips/2026-12-17-deep-three-prairie.mp4",
   "thumb": "thumbs/2026-12-17-deep-three-prairie.jpg",
   "mb": 5.3
+ },
+ {
+  "date": "2026-12-18",
+  "name": "2026-12-18-buzzer-beater-summit",
+  "format": "buzzer",
+  "hook": "Buzzer beater or brick?",
+  "court": "Summit",
+  "seconds": 10.6,
+  "clip": "clips/2026-12-18-buzzer-beater-summit.mp4",
+  "thumb": "thumbs/2026-12-18-buzzer-beater-summit.jpg",
+  "mb": 6.3
  }
 ]
