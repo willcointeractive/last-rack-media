@@ -207,5 +207,16 @@
   "clip": "clips/2026-12-18-buzzer-beater-summit.mp4",
   "thumb": "thumbs/2026-12-18-buzzer-beater-summit.jpg",
   "mb": 6.3
+ },
+ {
+  "date": "2026-12-19",
+  "name": "2026-12-19-crosswind-pool",
+  "format": "wind",
+  "hook": "Can you bend a shot through the wind?",
+  "court": "Drained Pool",
+  "seconds": 13.6,
+  "clip": "clips/2026-12-19-crosswind-pool.mp4",
+  "thumb": "thumbs/2026-12-19-crosswind-pool.jpg",
+  "mb": 3.6
  }
 ]
