@@ -218,5 +218,16 @@
   "clip": "clips/2026-12-19-crosswind-pool.mp4",
   "thumb": "thumbs/2026-12-19-crosswind-pool.jpg",
   "mb": 3.6
+ },
+ {
+  "date": "2026-12-20",
+  "name": "2026-12-20-trick-dunks-class",
+  "format": "dunk",
+  "hook": "Hardest trick dunk in a basketball game?",
+  "court": "Classroom",
+  "seconds": 15.6,
+  "clip": "clips/2026-12-20-trick-dunks-class.mp4",
+  "thumb": "thumbs/2026-12-20-trick-dunks-class.jpg",
+  "mb": 9.0
  }
 ]
