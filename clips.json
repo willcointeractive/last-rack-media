@@ -229,5 +229,16 @@
   "clip": "clips/2026-12-20-trick-dunks-class.mp4",
   "thumb": "thumbs/2026-12-20-trick-dunks-class.jpg",
   "mb": 9.0
+ },
+ {
+  "date": "2026-12-21",
+  "name": "2026-12-21-buzzer-beater-forest",
+  "format": "buzzer",
+  "hook": "Buzzer beater or brick?",
+  "court": "Forest",
+  "seconds": 10.6,
+  "clip": "clips/2026-12-21-buzzer-beater-forest.mp4",
+  "thumb": "thumbs/2026-12-21-buzzer-beater-forest.jpg",
+  "mb": 5.0
  }
 ]
