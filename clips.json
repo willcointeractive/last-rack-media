@@ -262,5 +262,38 @@
   "clip": "clips/2026-12-23-trick-dunks-reef.mp4",
   "thumb": "thumbs/2026-12-23-trick-dunks-reef.jpg",
   "mb": 9.7
+ },
+ {
+  "date": "2026-12-24",
+  "name": "2026-12-24-xmas-eve-dunks-northpole",
+  "format": "dunk",
+  "hook": "Christmas Eve trick dunks at the North Pole",
+  "court": "North Pole",
+  "seconds": 17.6,
+  "clip": "clips/2026-12-24-xmas-eve-dunks-northpole.mp4",
+  "thumb": "thumbs/2026-12-24-xmas-eve-dunks-northpole.jpg",
+  "mb": 12.6
+ },
+ {
+  "date": "2026-12-25",
+  "name": "2026-12-25-christmas-buzzer-northpole",
+  "format": "buzzer",
+  "hook": "Christmas Day buzzer beater or brick?",
+  "court": "North Pole",
+  "seconds": 10.6,
+  "clip": "clips/2026-12-25-christmas-buzzer-northpole.mp4",
+  "thumb": "thumbs/2026-12-25-christmas-buzzer-northpole.jpg",
+  "mb": 6.3
+ },
+ {
+  "date": "2026-12-26",
+  "name": "2026-12-26-deep-three-northpole",
+  "format": "deep",
+  "hook": "How deep can you go at the North Pole?",
+  "court": "North Pole",
+  "seconds": 13.6,
+  "clip": "clips/2026-12-26-deep-three-northpole.mp4",
+  "thumb": "thumbs/2026-12-26-deep-three-northpole.jpg",
+  "mb": 6.6
  }
 ]
