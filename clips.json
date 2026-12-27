@@ -295,5 +295,16 @@
   "clip": "clips/2026-12-26-deep-three-northpole.mp4",
   "thumb": "thumbs/2026-12-26-deep-three-northpole.jpg",
   "mb": 6.6
+ },
+ {
+  "date": "2026-12-27",
+  "name": "2026-12-27-crosswind-arcade",
+  "format": "wind",
+  "hook": "Can you bend a shot through the wind?",
+  "court": "Arcade",
+  "seconds": 13.6,
+  "clip": "clips/2026-12-27-crosswind-arcade.mp4",
+  "thumb": "thumbs/2026-12-27-crosswind-arcade.jpg",
+  "mb": 5.7
  }
 ]
