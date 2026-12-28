@@ -306,5 +306,16 @@
   "clip": "clips/2026-12-27-crosswind-arcade.mp4",
   "thumb": "thumbs/2026-12-27-crosswind-arcade.jpg",
   "mb": 5.7
+ },
+ {
+  "date": "2026-12-28",
+  "name": "2026-12-28-buzzer-beater-pier",
+  "format": "buzzer",
+  "hook": "Buzzer beater or brick?",
+  "court": "Lighthouse Pier",
+  "seconds": 10.6,
+  "clip": "clips/2026-12-28-buzzer-beater-pier.mp4",
+  "thumb": "thumbs/2026-12-28-buzzer-beater-pier.jpg",
+  "mb": 6.1
  }
 ]
