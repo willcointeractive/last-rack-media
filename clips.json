@@ -317,5 +317,16 @@
   "clip": "clips/2026-12-28-buzzer-beater-pier.mp4",
   "thumb": "thumbs/2026-12-28-buzzer-beater-pier.jpg",
   "mb": 6.1
+ },
+ {
+  "date": "2026-12-29",
+  "name": "2026-12-29-basketball-iq-neon",
+  "format": "iq",
+  "hook": "Basketball IQ test: read the wind",
+  "court": "Neon Drive",
+  "seconds": 11.6,
+  "clip": "clips/2026-12-29-basketball-iq-neon.mp4",
+  "thumb": "thumbs/2026-12-29-basketball-iq-neon.jpg",
+  "mb": 5.9
  }
 ]
