@@ -328,5 +328,16 @@
   "clip": "clips/2026-12-29-basketball-iq-neon.mp4",
   "thumb": "thumbs/2026-12-29-basketball-iq-neon.jpg",
   "mb": 5.9
+ },
+ {
+  "date": "2026-12-30",
+  "name": "2026-12-30-trick-dunks-rooftop",
+  "format": "dunk",
+  "hook": "Hardest trick dunk in a basketball game?",
+  "court": "Rooftop",
+  "seconds": 15.6,
+  "clip": "clips/2026-12-30-trick-dunks-rooftop.mp4",
+  "thumb": "thumbs/2026-12-30-trick-dunks-rooftop.jpg",
+  "mb": 8.6
  }
 ]
