@@ -339,5 +339,16 @@
   "clip": "clips/2026-12-30-trick-dunks-rooftop.mp4",
   "thumb": "thumbs/2026-12-30-trick-dunks-rooftop.jpg",
   "mb": 8.6
+ },
+ {
+  "date": "2026-12-31",
+  "name": "2026-12-31-deep-three-mall",
+  "format": "deep",
+  "hook": "How deep can you go in this basketball game?",
+  "court": "Galleria",
+  "seconds": 13.6,
+  "clip": "clips/2026-12-31-deep-three-mall.mp4",
+  "thumb": "thumbs/2026-12-31-deep-three-mall.jpg",
+  "mb": 6.0
  }
 ]
