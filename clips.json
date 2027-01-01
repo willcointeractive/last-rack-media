@@ -350,5 +350,16 @@
   "clip": "clips/2026-12-31-deep-three-mall.mp4",
   "thumb": "thumbs/2026-12-31-deep-three-mall.jpg",
   "mb": 6.0
+ },
+ {
+  "date": "2027-01-01",
+  "name": "2027-01-01-deep-three-space",
+  "format": "deep",
+  "hook": "How deep can you go in this basketball game?",
+  "court": "Moon Base",
+  "seconds": 13.6,
+  "clip": "clips/2027-01-01-deep-three-space.mp4",
+  "thumb": "thumbs/2027-01-01-deep-three-space.jpg",
+  "mb": 4.3
  }
 ]
