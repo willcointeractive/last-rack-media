@@ -361,5 +361,16 @@
   "clip": "clips/2027-01-01-deep-three-space.mp4",
   "thumb": "thumbs/2027-01-01-deep-three-space.jpg",
   "mb": 4.3
+ },
+ {
+  "date": "2027-01-02",
+  "name": "2027-01-02-buzzer-beater-desert",
+  "format": "buzzer",
+  "hook": "Buzzer beater or brick?",
+  "court": "Pyramids",
+  "seconds": 10.6,
+  "clip": "clips/2027-01-02-buzzer-beater-desert.mp4",
+  "thumb": "thumbs/2027-01-02-buzzer-beater-desert.jpg",
+  "mb": 6.1
  }
 ]
